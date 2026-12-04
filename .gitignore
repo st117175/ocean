@@ -1,0 +1,21 @@
+# Simulation results
+results/
+results_*/
+time_study/
+grid_study/
+checkpoints/
+
+# Large simulation files
+*.jld2
+*.h5
+*.hdf5
+*.nc
+*.vtk
+
+# Logs
+*.log
+
+# Local settings and secrets
+.env
+.DS_Store
+Thumbs.db
