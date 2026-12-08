@@ -155,4 +155,3 @@ end
 # end
 # To vary stratification, use LESCase(name="...", mixed_depth=3.0,
 #     dTdz_below=0.05, dSdz_below=-0.04, Qloss=100, tau_x=0.05)
-AnisotropicMinimumDissipation(
